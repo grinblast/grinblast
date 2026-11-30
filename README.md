@@ -12,3 +12,15 @@ I am an MSc student in Petroleum Engineering at Skoltech. I work on reservoir si
 [LinkedIn](https://www.linkedin.com/in/magomedrashad-ismailov-973ba9410/)
 
 
+
+## Project workflow
+
+```mermaid
+flowchart LR
+    A[Research projects] --> B[Pore-scale flow modeling]
+    A --> C[Avar speech and text tools]
+    C --> D[ASR]
+    C --> E[TTS]
+    C --> F[OCR]
+```
+
